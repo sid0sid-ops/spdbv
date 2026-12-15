@@ -1,0 +1,9 @@
+part,method,sd_steps,cg_steps,total_steps,bonds_kj_mol,angles_kj_mol,torsion_kj_mol,improper_kj_mol,nonbonded_kj_mol,electrostatic_kj_mol,total_energy_kj_mol
+Part (a),Initial (Unminimized),0,0,0,123.426,159.179,297.115,54.949,-190.55,-1194.14,-750.018
+Part (b),Steepest Descent,100,0,100,23.197,110.624,210.133,31.159,-710.80,-1273.92,-1609.613
+Part (b),Steepest Descent,1000,0,1000,26.676,127.954,155.740,32.221,-782.52,-1373.80,-1813.734
+Part (b),Steepest Descent,5000,0,5000,25.326,126.185,118.786,33.831,-797.19,-1438.63,-1931.694
+Part (c),Conjugate Gradient,0,10,10,26.492,75.980,261.350,33.283,-477.02,-1204.79,-1284.703
+Part (c),Conjugate Gradient,0,100,100,23.197,110.624,210.133,31.159,-710.80,-1273.92,-1609.613
+Part (c),Conjugate Gradient,0,500,500,26.780,125.525,169.522,31.547,-776.00,-1348.31,-1770.938
+Part (e),Combined (SD + CG),1000,100,1100,26.474,128.442,153.282,32.266,-783.30,-1376.93,-1819.770

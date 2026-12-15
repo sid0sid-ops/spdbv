@@ -1,0 +1,9 @@
+please do
+$F = open file "q1_script_out.txt" in usrstuff for writing;
+$E0 = compute in 0 energy;
+print on $F "INITIAL_ENERGY=" + (string)$E0;
+$SEL = select in 0 all;
+$E100 = minimize $SEL with 100 cycles;
+print on $F "SD_100=" + (string)$E100;
+close file $F;
+thank you

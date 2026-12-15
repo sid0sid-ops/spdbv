@@ -1,0 +1,15 @@
+services:
+  spdbv:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: sid-spdbv:latest
+    container_name: spdbv
+    platform: linux/amd64
+    restart: "no"
+    ports:
+      - "3001:3001"
+    volumes:
+      - "./data:/workspace/practical"
+      - "./results:/workspace/results"
+    shm_size: "1gb"
